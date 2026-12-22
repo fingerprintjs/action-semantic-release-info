@@ -1,8 +1,13 @@
 # GitHub Action - Get Next Semantic Release Info
-This GitHub Action summarizes information about the next semantic release. It does not publish the release. The information is exported as output variables of the GitHub action.
 
-> **Note**
-> This package isn’t part of our core product. It’s kindly shared “as-is” without any guaranteed level of support from Fingerprint. We warmly welcome community contributions.
+> [!CAUTION]
+> **This repository is deprecated and archived.**
+>
+> Fingerprint no longer maintains this GitHub Action and will not publish updates, bug fixes, or security patches. Contributions are no longer accepted.
+>
+> Existing workflows referencing published tags continue to work as-is while the repository remains publicly archived. Do not adopt this action in new projects. If you depend on it and need changes, fork the repository or migrate to another release tool.
+
+This GitHub Action summarizes information about the next semantic release. It does not publish the release. The information is exported as output variables of the GitHub action.
 
 ## Usage
 
